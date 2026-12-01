@@ -4319,6 +4319,568 @@
      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378874119308918"
     }
    ]
+  },
+  {
+   "id": "saffron",
+   "name": "Saffron",
+   "color": "#a67c00",
+   "standard": "new",
+   "tagline": "Three hand-picked threads that coloured the rice of three continents.",
+   "framing": "Saffron is three red threads picked by hand from each autumn flower \u2014 the world's most expensive spice by weight \u2014 that began as Aegean dye and ritual, coloured the rice of three continents, and still makes a Swedish winter bun glow gold.",
+   "stops": [
+    {
+     "place": "Akrotiri, Santorini",
+     "country": "Greece",
+     "lat": 36.35,
+     "lon": 25.4,
+     "year": -1600,
+     "era": "c. 1600 BCE",
+     "note": "Saffron starts in the archaeological record here, not as a traded good but as a painted one. In the building called Xeste 3 at Akrotiri, buried by the Thera eruption around 1600 BCE, frescoes show women and girls picking crocus flowers and bringing them in baskets to a seated goddess \u2014 the \u201cSaffron Gatherers\u201d fresco, one of the earliest visual records of any spice harvest.",
+     "use": "Dye, medicine, and ritual together. The frescoes\u2019 context \u2014 a building interpreted as a place of initiation \u2014 and the Linear B records of saffron on Crete suggest the threads were valued as a golden-yellow dye for cloth and as a medicinal and ritual substance, gathered by women as skilled, communal work. Whether the Akrotiri crocus is exactly C. sativus or its wild precursor is debated, but the harvest depicted is unmistakably a crocus harvest.",
+     "highlightDish": {
+      "name": "No dish \u2014 and that is the argument",
+      "blurb": "The first saffron we can see was gathered for a goddess, not a pot.",
+      "why": "Its culinary career comes later; its first career was colour and ritual."
+     }
+    },
+    {
+     "place": "Isfahan",
+     "country": "Persia",
+     "lat": 32.65,
+     "lon": 51.68,
+     "year": -1000,
+     "era": "c. 1000 BCE",
+     "note": "Persian cultivation of saffron is reported from Derbena and Isfahan by the 10th century BCE, and saffron is documented in a 7th-century BCE Assyrian botanical treatise compiled under Ashurbanipal. Persian growers threaded it into royal carpets and funeral shrouds, scattered it across beds, and mixed it into hot teas as a remedy for melancholy.",
+     "use": "Dye, perfume, and medicine first; food second. Persian worshippers offered saffron to deities; its golden colour marked royalty and ritual. In the kitchen it coloured rice and sweets, but its prestige uses \u2014 dyeing cloth a yellow no other plant could match, scenting rooms and bodies \u2014 came first and set its price.",
+     "highlightDish": {
+      "name": "Saffron rice for a Persian feast",
+      "blurb": "Threads steeped and scattered over steamed rice.",
+      "why": "It is the Persian transformation in miniature \u2014 saffron used not for flavour alone but for the golden colour that announced a feast, the use that every later rice dish (pilaf, paella, risotto) inherits."
+     }
+    },
+    {
+     "place": "Pampore, Kashmir",
+     "country": "India",
+     "lat": 34.02,
+     "lon": 74.93,
+     "year": -500,
+     "era": "c. 500 BCE",
+     "note": "How saffron reached Kashmir is genuinely disputed. One account has Persian rulers transplanting corms to Kashmiri soil after conquering the region, with a first harvest before 500 BCE; Kashmiri legend instead credits two itinerant Sufi saints, Khwaja Masood Wali and Sheikh Shariffudin, in the 11th\u201312th centuries CE. The older account is favoured by most historians (the saints are thought to have been Kashmiris themselves), and the ancient Nilmat Purana mentions saffron cultivation \u2014 but the question is not closed.",
+     "use": "Medicine, dye, and high cuisine. Kashmiri saffron became famed for its deep colour and aroma; in the Mughal era it went into kehwa (green tea with saffron and almonds), into rogan josh and rich pulaos, and into sweets. Pampore, on the Jhelum\u2019s alluvial plateau, remains Kashmir\u2019s saffron bowl, harvested in autumn by families picking flowers at dawn.",
+     "highlightDish": {
+      "name": "Kashmiri kehwa",
+      "blurb": "Green tea with saffron threads and crushed almonds.",
+      "why": "It is saffron as Kashmir uses it \u2014 a pinch in a cup, colour and perfume rather than bulk flavour \u2014 and the drink that still greets guests in the valley."
+     }
+    },
+    {
+     "place": "Rome",
+     "country": "Italy",
+     "lat": 41.89,
+     "lon": 12.48,
+     "year": 100,
+     "era": "c. 100 CE",
+     "note": "Saffron reached Rome through the eastern trade, and by the imperial period it was a familiar luxury. Greek writers from Homer onward name krokos; Roman writers describe saffron strewn in halls, courts, and theatres, and in the baths, and the streets of Rome were sprinkled with saffron water when Nero made his entry into the city.",
+     "use": "Perfume, dye, and medicine, with cooking a secondary use. Saffron scented baths and salves, dyed cloth (at first a royal colour, later associated with courtesans), and appeared in Apicius\u2019s cookbook \u2014 the first Roman cookbook \u2014 as a seasoning. Its flavour is hay-like and floral, but in Rome its colour and scent mattered more than its taste.",
+     "highlightDish": {
+      "name": "No dish \u2014 a preparation instead",
+      "blurb": "Saffron-scented bath water and strewn petals.",
+      "why": "It is Rome\u2019s honest use of saffron \u2014 perfume for a crowd, not seasoning for a pot \u2014 and it explains why the spice stayed expensive: it was consumed by the streetful."
+     }
+    },
+    {
+     "place": "C\u00f3rdoba, al-Andalus",
+     "country": "Spain",
+     "lat": 37.88,
+     "lon": -4.77,
+     "year": 961,
+     "era": "c. 961",
+     "note": "Arabs cultivated saffron in Spain by about 961 (the 1911 Britannica date), introduced during the Moorish period \u2014 most accounts put its Iberian arrival in the 9th\u201310th centuries, carried by the same Arab trade and conquest that brought rice, citrus, and sugar to the peninsula. The Spanish word azafr\u00e1n comes from Arabic za\u2019far\u0101n, from the old Persian for a golden thread.",
+     "use": "Colour as flavour. For the Andalus\u00edes, the colour of prepared food mattered as much as its taste, and saffron\u2019s golden hue was esteemed above all. It coloured rice dishes, stews, and sweets, and before American peppers arrived, saffron was Spain\u2019s whole colour-and-warmth system \u2014 there was no paprika yet.",
+     "highlightDish": {
+      "name": "Andalusi saffron rice",
+      "blurb": "Rice cooked golden with saffron, the ancestor of paella.",
+      "why": "It is the moment saffron became a rice spice, the role that defines it in Spain to this day. Without this stop there is no paella."
+     }
+    },
+    {
+     "place": "Saffron Walden",
+     "country": "England",
+     "lat": 52.02,
+     "lon": 0.24,
+     "year": 1400,
+     "era": "c. 1400",
+     "note": "Saffron was in England by the 10th century (mentioned in an English leech-book) and was grown in East Anglia from the 14th century. The town of Walden \u2014 originally Chipping Walden \u2014 renamed itself Saffron Walden for the crop that made it rich: saffron gardens are documented there by 1481, and by the early 16th century it was the centre of England\u2019s saffron industry. The famous story \u2014 a pilgrim smuggling a corm home from Tripoli hidden in his hollow staff, on pain of death \u2014 comes from Hakluyt (1582) and is legend, not record; the Essex Field Club\u2019s own history calls it \u201cmay be mythical.\u201d",
+     "use": "Dye, medicine, and cooking, as a cash crop for smallholders. An acre of crocuses could bring in serious money, and saffron was titheable by 1444. In the kitchen it coloured breads and cakes for feast days; in medicine it was dosed against plague and melancholy \u2014 the medieval \u201chappy pill.\u201d",
+     "highlightDish": {
+      "name": "English saffron cake",
+      "blurb": "A yeasted, saffron-yellow cake kept alive in Cornwall after the East Anglian industry died.",
+      "why": "It is saffron as a feast-day colour in bread, the English use that outlived the English crop."
+     }
+    },
+    {
+     "place": "Lancaster County, Pennsylvania",
+     "country": "USA",
+     "lat": 40.04,
+     "lon": -76.31,
+     "year": 1730,
+     "era": "c. 1730",
+     "note": "German-speaking settlers \u2014 Schwenkfelders arriving from Silesia in 1734, and Mennonite and Amish neighbours \u2014 brought saffron corms to southeastern Pennsylvania, where saffron had been grown since the 1700s. The spice came with old-world crops like spelt, and Pennsylvania Dutch cooks kept it alive as a garden crop long after commercial growing faded.",
+     "use": "Everyday yellow. Pennsylvania Dutch cooks put saffron in chicken pot pie, bread stuffing, scalloped potatoes, soups, and teas \u2014 so thoroughly that, in food historian William Woys Weaver\u2019s phrase, saffron-loving Pennsylvanians were called Geeldeitsch, \u201cYellow Dutch.\u201d Saffron also served as a domestic remedy for measles and fevers, and before the Revolution it traded on the Philadelphia commodity exchange at a price reported as equal to gold.",
+     "highlightDish": {
+      "name": "Pennsylvania Dutch chicken pot pie",
+      "blurb": "Golden with saffron.",
+      "why": "It is the most democratic use of saffron in the whole journey \u2014 a farmhouse noodle-and-chicken dish coloured yellow not for a feast but for Tuesday supper."
+     }
+    },
+    {
+     "place": "Milan",
+     "country": "Italy",
+     "lat": 45.46,
+     "lon": 9.19,
+     "year": 1809,
+     "era": "1809",
+     "note": "Saffron had been in Lombardy since the Middle Ages, in the medieval riso col zafran \u2014 saffron rice pilaf known to both Jews and Arabs \u2014 but the dish that made it famous was printed late. The beloved origin legend dates it to September 8, 1574, when the glassmaker\u2019s apprentice nicknamed \u201cZafferano\u201d supposedly had saffron rice served as a joke at a wedding during Milan Cathedral\u2019s construction. There is no printed mention of the dish between 1574 and 1809, and the legend is flagged as such.",
+     "use": "The colour and perfume of the city\u2019s signature rice. The 1809 Cuoco Moderno prints riso giallo in padella \u2014 rice saut\u00e9ed in butter, marrow, and onion, moistened with broth in which saffron is dissolved \u2014 and Felice Luraschi\u2019s 1829 cookbook names it risotto alla milanese giallo. The technique is mantecatura: beating butter and Parmesan into the rice at the end, with saffron dissolved in the broth so the whole pot turns gold.",
+     "highlightDish": {
+      "name": "Risotto alla milanese",
+      "blurb": "Saffron rice finished with butter and Parmesan by mantecatura.",
+      "why": "It is saffron as pure colour and perfume in rice, the same job it did in Persia and al-Andalus, perfected by a technique \u2014 mantecatura \u2014 that exists to carry it."
+     }
+    },
+    {
+     "place": "Valencia",
+     "country": "Spain",
+     "lat": 39.47,
+     "lon": -0.38,
+     "year": 1850,
+     "era": "c. 1850",
+     "note": "Paella grew out of the Valencian huerta\u2019s rice culture in the 19th century, built on the Andalusi saffron-rice tradition and on La Mancha saffron. The dish\u2019s name comes from the wide pan it is cooked in, and its colour comes from a pinch of saffron dissolved in the stock \u2014 the same pinch that coloured Andalusi rice eight centuries earlier.",
+     "use": "A pinch, not a handful. Paella valenciana \u2014 rice, vegetables, snails, rabbit and chicken in the traditional version \u2014 depends on saffron for its amber colour and its hay-like perfume, and Spanish cooks are famously exact about using real saffron: in poor homes, artificial yellow colouring once stood in for it in la comida amarilla, \u201cthe yellow meal.\u201d",
+     "highlightDish": {
+      "name": "Paella valenciana",
+      "blurb": "Rice, vegetables, snails, rabbit and chicken, amber with saffron.",
+      "why": "It is the most famous saffron dish on earth, and the proof that a pinch of a spice can define a cuisine \u2014 no saffron, no paella, whatever else is in the pan."
+     }
+    },
+    {
+     "place": "Stockholm",
+     "country": "Sweden",
+     "lat": 59.33,
+     "lon": 18.06,
+     "year": 1900,
+     "era": "c. 1900",
+     "note": "Saffron reached Sweden through the same medieval spice trade that brought cardamom, but its Swedish career is younger and more seasonal. By the 19th century, saffron buns were being served at St. Lucia\u2019s Day breakfasts in western Sweden, and the custom spread until it became a national December ritual.",
+     "use": "Light against darkness. On December 13 \u2014 the old longest night before the Gregorian calendar reform \u2014 girls dressed as Lucia, in white with a crown of candles, serve lussekatter: S-shaped saffron buns, golden from a generous dose of saffron, each curl studded with a raisin. The older name, dj\u00e4vulskatter (\u201cdevil\u2019s cats\u201d), and the German duyvelskat tradition behind it, tied the buns to warding off evil on the longest night; saffron\u2019s sunny colour was the protection.",
+     "highlightDish": {
+      "name": "Lussekatter",
+      "blurb": "St. Lucia\u2019s S-shaped saffron buns, each curl studded with a raisin.",
+      "why": "It is saffron used for its colour as symbolism \u2014 gold standing in for the sun in the darkest month \u2014 which is the oldest use of all, returning in a bun."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "Encyclopaedia Britannica 1911, \u201cSaffron\u201d (Wikisource)",
+     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Saffron"
+    },
+    {
+     "label": "History of saffron (Hellenica World)",
+     "url": "https://www.hellenicaworld.com/Greece/LX/en/HistoryOfSaffron.html"
+    },
+    {
+     "label": "Karakurt G\u00f6ksal, \u201cThe Scent of the Gods, the Treasure of Kings\u201d (Phaselis, 2026)",
+     "url": "http://journal.phaselis.org/wp-content/uploads/2026/05/Pha_26004.pdf"
+    },
+    {
+     "label": "Saveur, \u201cFrom the Saffron Fields of Spain\u201d",
+     "url": "https://www.saveur.com/article/Travels/From-the-Saffron-Fields-of-Spain/"
+    },
+    {
+     "label": "Saveur, \u201cMeet One of the Last Pennsylvania Families Growing American Saffron\u201d",
+     "url": "https://www.saveur.com/pennsylvania-gold"
+    },
+    {
+     "label": "Italy Heritage, \u201cRisotto alla Milanese\u201d",
+     "url": "https://www.italyheritage.com/cuisine/food/risotto-milanese.htm"
+    },
+    {
+     "label": "Atlas Obscura, \u201cLussekatter\u201d",
+     "url": "https://www.atlasobscura.com/foods/lussekatter-swedish-saffron-buns"
+    }
+   ]
+  },
+  {
+   "id": "olive",
+   "name": "Olive",
+   "color": "#556b2f",
+   "standard": "new",
+   "tagline": "The bitter wild fruit that became the Mediterranean\u2019s fat, fuel, soap, and blessing.",
+   "framing": "The olive turned a bitter wild fruit into the Mediterranean\u2019s cooking fat, lamp fuel, soap base, and anointing oil \u2014 a tree crop that fed, lit, cleaned, and blessed the same households for thousands of years.",
+   "stops": [
+    {
+     "place": "Kfar Samir, Carmel coast",
+     "country": "Israel",
+     "lat": 32.82,
+     "lon": 34.99,
+     "year": -6000,
+     "era": "c. 6000 BCE",
+     "note": "Wild oleasters already grew around the eastern Mediterranean; here, in the Levant, people began selecting and pressing them. Thousands of crushed olive pits at Kfar Samir, a submerged Chalcolithic site, are the early evidence for systematic oil production, roughly 7,000 years ago.",
+     "use": "Oil first, fruit second. The raw olive is too bitter to eat off the tree; pressing turned it into a storable fat, a fuel, and a salve. Curing in brine or lye to make table olives came as a parallel technique, but oil was the transformation that made the tree worth planting.",
+     "highlightDish": {
+      "name": "No dish \u2014 and that is the argument",
+      "blurb": "The first olive product we can prove is pressed oil, not a recipe.",
+      "why": "Its earliest kitchen role was as fat and light, and every later dish in this journey is built on that pressed oil."
+     }
+    },
+    {
+     "place": "Knossos, Crete",
+     "country": "Greece",
+     "lat": 35.3,
+     "lon": 25.16,
+     "year": -3500,
+     "era": "c. 3500 BCE",
+     "note": "Olive cultivation reached Crete from the east by the Bronze Age; by Minoan palace times it was a recorded state commodity. Linear B tablets and palace storerooms at Knossos list oil in quantity, shipped in amphorae.",
+     "use": "Palace oil for food, light, perfume, and ritual. Minoan oil was pressed, stored, and redistributed by the palace; it was burned in lamps, rubbed on skin, mixed with scent, and poured as offering, as well as eaten. Surplus oil paid for imports \u2014 oil was wealth you could pour.",
+     "highlightDish": {
+      "name": "Barley bread dipped in new oil",
+      "blurb": "The simplest Minoan use: bread as the vehicle, oil as the flavour and the fat.",
+      "why": "It shows oil moving from palace store to daily table, and it is the use that survives."
+     }
+    },
+    {
+     "place": "Thebes",
+     "country": "Egypt",
+     "lat": 25.69,
+     "lon": 32.64,
+     "year": -1500,
+     "era": "c. 1500 BCE",
+     "note": "Egypt\u2019s climate suited the olive poorly compared with the Levant and Aegean, so much of its oil arrived by trade \u2014 in amphorae on ships like the Uluburun wreck, which carried oil among its cargo \u2014 while some local groves grew in the Delta and Fayum.",
+     "use": "Cosmetic, medicinal, and ritual oil more than cooking fat. Egyptian oil perfumed the body, dressed hair, treated skin, and served in funerary and temple ritual; in the kitchen, Egypt\u2019s everyday fats remained animal and sesame-based, and olive oil stayed a prized import.",
+     "highlightDish": {
+      "name": "No dish \u2014 a preparation instead",
+      "blurb": "Perfumed olive oil unguent.",
+      "why": "It is Egypt\u2019s honest use \u2014 oil as scent and salve \u2014 and it explains why an imported oil could be worth a ship\u2019s cargo space."
+     }
+    },
+    {
+     "place": "Massalia (Marseille)",
+     "country": "France",
+     "lat": 43.3,
+     "lon": 5.37,
+     "year": -600,
+     "era": "c. 600 BCE",
+     "note": "Greek colonists from Phocaea founded Massalia around 600 BCE and brought the olive with them; the tree took root along the Proven\u00e7al coast. Pliny\u2019s later account dates the olive\u2019s arrival in Gaul to this Phocaean foundation.",
+     "use": "Oil and table olives in a Greek colonial kitchen \u2014 fruit cured in brine, oil for cooking, dressing, and lamps \u2014 planted wherever the climate allowed and traded inland with local peoples.",
+     "highlightDish": {
+      "name": "Brine-cured olives with bread",
+      "blurb": "Curing is the technique that made the fruit itself edible.",
+      "why": "A bowl of cured olives with bread is still the Proven\u00e7al table\u2019s opening move."
+     }
+    },
+    {
+     "place": "Athens",
+     "country": "Greece",
+     "lat": 37.98,
+     "lon": 23.73,
+     "year": -500,
+     "era": "c. 500 BCE",
+     "note": "The olive was already old in Greece by classical times; Athenian myth made it Athena\u2019s gift to the city, and Athenian law and export practice made it the city\u2019s cash crop. Attic oil was shipped across the Aegean in distinctive amphorae, and prize amphorae of oil went to victors at the Panathenaic games.",
+     "use": "Everything at once \u2014 cooking fat, lamp fuel, athlete\u2019s rub, medicine, and ritual oil. Greeks ate olives as a staple accompaniment, cooked with oil, lit their homes with it, and oiled their bodies before exercise and after bathing. Cutting down an olive tree was a serious offence in Athenian law, a measure of how much the tree was worth.",
+     "highlightDish": {
+      "name": "Olives, bread, and cheese",
+      "blurb": "The classical Greek table.",
+      "why": "It is the olive in its everyday Greek role, not as luxury but as the salty, fatty accompaniment that made bread a meal."
+     }
+    },
+    {
+     "place": "Baetica (Seville region)",
+     "country": "Spain",
+     "lat": 37.39,
+     "lon": -5.99,
+     "year": 100,
+     "era": "c. 100 CE",
+     "note": "Rome took the olive to industrial scale. Phoenicians had brought it to Iberia around 1000 BCE, but Roman Baetica in the 1st\u20132nd centuries CE became the empire\u2019s great oil province; Baetican amphorae, and the vast Monte Testaccio dump of broken oil jars in Rome, testify to the volume.",
+     "use": "Oil as a mass commodity. Baetican estates pressed oil for cooking across the empire, for lamps, baths, and soap, and for the army\u2019s ration; in Roman kitchens oil carried flavour, preserved food, and fried, dressed, and finished dishes described by Cato and Apicius.",
+     "highlightDish": {
+      "name": "Epityrum",
+      "blurb": "Cato\u2019s olive relish of chopped green and black olives pounded with oil, vinegar, coriander, cumin, fennel, and mint.",
+      "why": "It is a Roman recipe we can actually read, and it shows the olive used twice over \u2014 fruit and oil in the same bowl \u2014 as a condiment that kept and travelled."
+     }
+    },
+    {
+     "place": "C\u00f3rdoba, al-Andalus",
+     "country": "Spain",
+     "lat": 37.88,
+     "lon": -4.77,
+     "year": 900,
+     "era": "c. 900",
+     "note": "Arab and Berber rule (from 711) kept Roman groves and improved their irrigation and pressing; C\u00f3rdoba, as caliphal capital, sat in an olive landscape whose product went to kitchens, lamps, and soap-makers across the Islamic Mediterranean.",
+     "use": "Oil, table olives, and soap. Andalusi cooks used oil as their principal cooking fat; olives were marinated with herbs and citrus as a table staple; and olive-oil soap \u2014 the ancestor of Castile soap \u2014 turned oil into a cleaning product traded far beyond Iberia. The Arabic al-zait gave Spanish aceite, the everyday word for oil itself.",
+     "highlightDish": {
+      "name": "Aceitunas ali\u00f1adas",
+      "blurb": "Marinated olives, dressed with oil, garlic, herbs, and citrus.",
+      "why": "It is the Andalusi table olive at its best \u2014 fruit cured, then dressed with oil, garlic, herbs, and citrus \u2014 and it is still served the same way in Andalusian bars today."
+     }
+    },
+    {
+     "place": "Lima",
+     "country": "Peru",
+     "lat": -12.04,
+     "lon": -77.03,
+     "year": 1560,
+     "era": "1560",
+     "note": "Spanish colonists brought the olive to South America in the 1500s, not the 1700s: the first seedlings from Spain are reported planted in Lima by Antonio de Rivera in 1560. The tree spread along South America\u2019s dry Pacific valleys, whose Mediterranean-like climate suited it, to Chile and Argentina.",
+     "use": "Table olives and oil in a colonial kitchen. Peruvian olives, cured in brine and later in the botija jar tradition, became a local staple \u2014 dark, salty, and oily \u2014 eaten with bread and cheese and cooked into stews, while oil served the same cooking and lighting roles it had in Spain.",
+     "highlightDish": {
+      "name": "Aceituna de botija",
+      "blurb": "Peru\u2019s dark cured olive.",
+      "why": "It is the Peruvian transformation \u2014 a Spanish tree, a Pacific valley, and a curing tradition that produced an olive Peruvians recognise as their own."
+     }
+    },
+    {
+     "place": "Mission San Diego de Alcal\u00e1, California",
+     "country": "USA",
+     "lat": 32.72,
+     "lon": -117.16,
+     "year": 1769,
+     "era": "1769",
+     "note": "Spanish Franciscan missionaries, moving north from Mexico, planted olives at Mission San Diego in 1769; the variety that grew from mission groves became known as the Mission olive, propagated by cuttings around Southern California.",
+     "use": "Mission oil and table olives for a self-sufficient settlement \u2014 oil for cooking, lamps, and ritual, olives cured for the table \u2014 in a landscape where the Mediterranean climate repeated itself.",
+     "highlightDish": {
+      "name": "California Mission olives, cured and canned ripe",
+      "blurb": "The mild, black, canned ripe olive.",
+      "why": "It is a Californian invention built on a mission tree, and it put olives on American tables that had never seen a Mediterranean grove."
+     }
+    },
+    {
+     "place": "Ja\u00e9n, Andalusia",
+     "country": "Spain",
+     "lat": 37.77,
+     "lon": -3.79,
+     "year": 2000,
+     "era": "c. 2000",
+     "note": "Spain, and Ja\u00e9n province above all, is now the centre of world olive-oil production \u2014 roughly 40% of world output, most of it from Andalusia, with Ja\u00e9n alone holding tens of millions of trees. The late-20th-century shift was from bulk oil shipped to Italy for bottling to estate-bottled extra virgin oil sold on its own name.",
+     "use": "Extra virgin oil as a finishing ingredient, not just a cooking fat. Modern Ja\u00e9n oils, mostly Picual, are pressed within hours of harvest, tasted like wine, and poured raw over finished dishes; the same oil still cooks, fries, and preserves, but its prestige use is now as a raw condiment.",
+     "highlightDish": {
+      "name": "Salmorejo cordob\u00e9s",
+      "blurb": "C\u00f3rdoba\u2019s thick emulsion of tomato, bread, garlic, and extra virgin olive oil.",
+      "why": "It is a dish that is mostly olive oil \u2014 the oil is not a medium but the body of the soup \u2014 and it only works with good, fresh, peppery oil."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "International Olive Council, World Catalogue of Olive Varieties, \u201cOrigin, domestication and geographical distribution\u201d",
+     "url": "https://worldolivecatalogue.internationaloliveoil.org/en/document/module-0-introduction/origin-domestication-geographical-distribution"
+    },
+    {
+     "label": "Besnard et al., Proceedings of the Royal Society B (2013), via Live Science",
+     "url": "https://www.livescience.com/26887-olive-tree-origins.html"
+    },
+    {
+     "label": "Diez et al., \u201cOlive domestication and diversification in the Mediterranean Basin,\u201d New Phytologist (2015), via PMC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6851578/"
+    },
+    {
+     "label": "Ohio State University Middle East Studies Center, \u201cOlive\u201d",
+     "url": "https://mesc.osu.edu/olive"
+    },
+    {
+     "label": "Breton, Warnock & Bervill\u00e9, \u201cOrigin and History of the Olive\u201d (InTech, 2012)",
+     "url": "https://www.researchgate.net/publication/334773029_Origin_and_History_of_the_Olive"
+    },
+    {
+     "label": "International Olive Council production figures, via Free Source Library",
+     "url": "https://freesourcelibrary.com/spains-olive-oil-dominance/"
+    }
+   ]
+  },
+  {
+   "id": "grape",
+   "name": "Grape",
+   "color": "#6a1b9a",
+   "standard": "new",
+   "tagline": "The fruit humans learned to ferment, dry, and press \u2014 wine, raisins, and vinegar from one vine.",
+   "framing": "The grape is the fruit humans learned to ferment, dry, and press into wine, raisins, and vinegar \u2014 a single vine that became ritual drink, daily ration, trade good, and, after a near-death in the 19th century, a grafted survivor grown on every temperate continent.",
+   "stops": [
+    {
+     "place": "Gadachrili Gora, Georgia",
+     "country": "Georgia",
+     "lat": 41.47,
+     "lon": 44.8,
+     "year": -6000,
+     "era": "c. 6000 BCE",
+     "note": "Neolithic villagers south of Tbilisi kept large ceramic jars whose residues carry tartaric acid \u2014 the fingerprint compound for grape \u2014 with malic, succinic, and citric acids, the chemical signature of wine. This is the earliest confirmed grape winemaking anywhere, published in PNAS (McGovern et al., 2017).",
+     "use": "Fermented drink from grape juice, almost certainly in the ancestor of the Georgian qvevri \u2014 a large clay vessel buried in the ground, where fermentation and storage happened in the same pot. The grape\u2019s trick was that its juice ferments on its own: wild yeasts on the skins turn sugar to alcohol without any added starter.",
+     "highlightDish": {
+      "name": "Qvevri wine",
+      "blurb": "Grape juice fermented with skins, stems, and pips in buried clay.",
+      "why": "It is the oldest wine method we can prove, and it is still Georgia\u2019s method \u2014 the journey\u2019s start and its living fossil in one vessel."
+     }
+    },
+    {
+     "place": "Areni-1 cave, Armenia",
+     "country": "Armenia",
+     "lat": 39.72,
+     "lon": 45.19,
+     "year": -4100,
+     "era": "c. 4100 BCE",
+     "note": "In a cave in the Areni gorge, archaeologists found a complete winemaking installation: a shallow pressing basin, fermentation and storage jars, and grape seeds and skins, dated to about 4100 BCE \u2014 the oldest known winery, not just wine.",
+     "use": "Deliberate production at scale: grapes trodden in the basin, juice run off to jars, wine stored for later. The seeds are domesticated-type, suggesting growers were already selecting vines, not just gathering wild fruit.",
+     "highlightDish": {
+      "name": "Areni cave wine",
+      "blurb": "Red wine pressed and stored in clay.",
+      "why": "It is the first wine we can watch being made, step by step, in a place built for nothing else."
+     }
+    },
+    {
+     "place": "Thebes",
+     "country": "Egypt",
+     "lat": 25.69,
+     "lon": 32.64,
+     "year": -1350,
+     "era": "c. 1350 BCE",
+     "note": "Wine reached Egypt from the Levant and was soon made locally in the Delta and around Thebes; Tutankhamun\u2019s tomb contained sealed wine jars labelled by estate, year, and maker \u2014 the world\u2019s oldest wine labels.",
+     "use": "Ritual and elite drink. Egyptian wine was served at feasts, poured as offering, and buried with kings for the afterlife; beer remained the everyday drink of most Egyptians, and wine stayed a prestige good, red and white, sometimes sweetened or spiced.",
+     "highlightDish": {
+      "name": "Tomb wine (a drink, not a dish)",
+      "blurb": "Wine served at a feast and buried with the king.",
+      "why": "Egypt\u2019s wine is inseparable from ritual and status, and a jar labelled for a pharaoh proves wine was already worth recording."
+     }
+    },
+    {
+     "place": "Athens",
+     "country": "Greece",
+     "lat": 37.98,
+     "lon": 23.73,
+     "year": -500,
+     "era": "c. 500 BCE",
+     "note": "Greek colonists and traders carried vines and wine across the Aegean and the western Mediterranean; by classical times wine was a Greek staple, traded in amphorae and drunk at the symposium, the drinking party that was also a literary and political institution.",
+     "use": "Wine diluted with water \u2014 usually one part wine to two or three of water \u2014 drunk with food, conversation, and music, never (in polite theory) neat. Greeks distinguished wines by place, and the symposium\u2019s mixing bowl, the krater, made dilution a social ritual. Raisins and fresh grapes travelled with the same trade.",
+     "highlightDish": {
+      "name": "Symposium wine",
+      "blurb": "Wine mixed in the krater and served with bread, cheese, and olives.",
+      "why": "It is wine as Greece used it \u2014 diluted, shared, talked over \u2014 and the model Rome inherited whole."
+     }
+    },
+    {
+     "place": "Bordeaux, Gaul",
+     "country": "France",
+     "lat": 44.84,
+     "lon": -0.58,
+     "year": 100,
+     "era": "c. 100 CE",
+     "note": "Rome carried viticulture into Gaul with soldiers, settlers, and merchants; Bordeaux\u2019s vineyards, planted under Roman rule, sent wine down the Gironde and across the empire in amphorae. Roman writers \u2014 Cato, Columella, Pliny \u2014 codified pruning, training, and pressing, and Roman law and trade made wine a daily necessity across classes.",
+     "use": "Wine as daily ration and trade good, in many forms: ordinary vinum for the table, posca (sour wine mixed with water) for soldiers and labourers, mulsum (wine sweetened with honey) as an aperitif, and passum from dried grapes. Vinegar, wine\u2019s second life, seasoned food and preserved it.",
+     "highlightDish": {
+      "name": "Mulsum",
+      "blurb": "Honeyed wine served at the start of a Roman meal.",
+      "why": "It shows Rome\u2019s range \u2014 wine sweetened, spiced, and served as a course in itself \u2014 and it is a Roman recipe tradition, not a modern guess."
+     }
+    },
+    {
+     "place": "Clos de Vougeot, Burgundy",
+     "country": "France",
+     "lat": 47.17,
+     "lon": 4.95,
+     "year": 1100,
+     "era": "c. 1100",
+     "note": "After Rome\u2019s fall, monasteries kept viticulture alive; Cistercian monks at C\u00eeteaux, founded 1098, built the Clos de Vougeot vineyard wall by wall, tasting and mapping which plots ripened best. Benedictine and Cistercian houses across Burgundy, the Rhine, and the Mosel did the same work.",
+     "use": "Wine as a monastic craft and a record. Monks selected vines, kept written notes on plots, and made wine for the Mass, the table, and sale; their plot-by-plot observations are the origin of terroir \u2014 the idea that a named patch of ground makes a distinct wine.",
+     "highlightDish": {
+      "name": "Clos de Vougeot red",
+      "blurb": "Pinot Noir from a walled monastic vineyard.",
+      "why": "It is terroir in its original form \u2014 one wall, one vineyard, one wine \u2014 made by monks who wrote down what each plot tasted like."
+     }
+    },
+    {
+     "place": "London",
+     "country": "England",
+     "lat": 51.51,
+     "lon": -0.13,
+     "year": 1300,
+     "era": "c. 1300",
+     "note": "After Eleanor of Aquitaine\u2019s marriage brought Bordeaux under English rule (1152), Gascon wine flowed to London; by the 13th\u201314th centuries \u201cclaret\u201d \u2014 the light red wine of Bordeaux \u2014 was England\u2019s everyday imported wine, taxed, shipped in barrels, and drunk in taverns.",
+     "use": "Claret as the English table wine \u2014 drunk young, light, and in quantity \u2014 alongside stronger sweet wines from the Mediterranean. England, too cold for reliable fine wine, became a wine-drinking nation without a wine-growing one, and Bordeaux\u2019s economy reorganised around the English market.",
+     "highlightDish": {
+      "name": "Bordeaux claret",
+      "blurb": "Drunk in a London tavern.",
+      "why": "Claret is not a grape but a trade relationship \u2014 Bordeaux\u2019s light red, made for England \u2014 and it shows wine as diplomacy and commerce, not just agriculture."
+     }
+    },
+    {
+     "place": "Mission San Diego de Alcal\u00e1, California",
+     "country": "USA",
+     "lat": 32.72,
+     "lon": -117.16,
+     "year": 1769,
+     "era": "1769",
+     "note": "Spanish vines had reached Mexico in the 1520s and Peru in the 1540s; Franciscan missionaries moving north from Mexico planted California\u2019s first vineyards at Mission San Diego in 1769, using the black Mission grape for sacramental wine. Native Californian grapes were sour and made poor wine, so the padres planted European stock.",
+     "use": "Sacramental and table wine for a self-sufficient mission \u2014 wine for Mass first, then for the table \u2014 made from the Mission grape, which dominated California wine until European varieties arrived in the mid-1800s.",
+     "highlightDish": {
+      "name": "Mission wine",
+      "blurb": "The dark, sweetish sacramental wine of the California missions.",
+      "why": "It is California\u2019s first wine, made for ritual rather than market, and the grape that carried California viticulture for a century."
+     }
+    },
+    {
+     "place": "Montpellier",
+     "country": "France",
+     "lat": 43.61,
+     "lon": 3.88,
+     "year": 1870,
+     "era": "c. 1870",
+     "note": "Phylloxera, a tiny root aphid from North America, arrived in France in the late 1850s, was first recorded in Languedoc in 1863, and within 25 years destroyed roughly a third of France\u2019s vineyards. Jules-\u00c9mile Planchon identified the insect as the cause; Charles Valentine Riley, Missouri\u2019s state entomologist, recognised that American vines resisted it; and growers Laliman and Bazille proposed grafting European vines onto American rootstocks.",
+     "use": "Grafted wine. The solution kept the European scion \u2014 the fruit, the variety, the flavour \u2014 on American roots that phylloxera could not kill. Reconstitution was slow, contested (Burgundy held out until 1887), and required matching rootstocks to chalky and limestone soils, work in which Texan ampelographer T. V. Munson was decisive.",
+     "highlightDish": {
+      "name": "A Bordeaux red from grafted Cabernet Sauvignon",
+      "blurb": "The same grape, on foreign roots.",
+      "why": "It proves the graft worked \u2014 the wine tastes of Bordeaux, not of the rootstock \u2014 and it is the reason the wine in the glass still exists at all."
+     }
+    },
+    {
+     "place": "Fresno, California",
+     "country": "USA",
+     "lat": 36.74,
+     "lon": -119.79,
+     "year": 1900,
+     "era": "c. 1900",
+     "note": "California\u2019s raisin industry grew in the San Joaquin Valley, where long hot summers dry grapes on trays in the sun. Scottish immigrant William Thompson\u2019s seedless grape \u2014 introduced in the 1870s, a Mediterranean \u201cOval Kishmish\u201d renamed Thompson Seedless \u2014 became the dominant raisin and table grape, and Armenian growers in the Fresno area brought Old World drying expertise to the valley.",
+     "use": "Dried grapes as storable food and trade good. Raisins kept without refrigeration, travelled in boxes, sweetened baking, and fed armies and school lunchboxes; the same grape, fresh, became America\u2019s supermarket table grape. Prohibition (1920\u201333) later pushed more California grapes into raisins and juice, keeping vineyards alive when wine could not legally be sold.",
+     "highlightDish": {
+      "name": "Thompson Seedless raisins",
+      "blurb": "Sun-dried in the San Joaquin Valley.",
+      "why": "It is the grape with the water taken out \u2014 the form that travelled furthest, kept longest, and fed the most people \u2014 and it closes the journey where the fresh fruit could never go."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "label": "McGovern et al., PNAS (2017), via University of Toronto",
+     "url": "https://www.utoronto.ca/news/archaeologists-find-earliest-evidence-winemaking"
+    },
+    {
+     "label": "SciTechDaily summary of the PNAS study",
+     "url": "https://scitechdaily.com/archaeologists-find-earliest-evidence-winemaking/"
+    },
+    {
+     "label": "2023 grapevine genome study (3,500+ vines), via This Day in Wine History",
+     "url": "https://thisdayinwinehistory.com/the-roots-of-the-vine-and-the-wine-exploring-the-origins-of-viticulture/"
+    },
+    {
+     "label": "North Carolina State University Entomology, \u201cGrape Crisis\u201d",
+     "url": "https://genent.cals.ncsu.edu/bug-bytes/tactics/host-resistance/grape-crisis/"
+    },
+    {
+     "label": "UC Davis Agricultural Issues Center, raisin and table-grape profiles",
+     "url": "https://cail.ucdavis.edu/profiles/Raisins-2006.pdf"
+    },
+    {
+     "label": "Wikipedia, \u201cAncient Rome and wine\u201d",
+     "url": "https://en.wikipedia.org/wiki/Roman_wine"
+    }
+   ]
   }
  ],
  "notes": "Journeys are editorial summaries of well-established food history (Columbian exchange, Portuguese and Dutch trade routes, Arab sugar expansion). Dates marked c. are approximate."

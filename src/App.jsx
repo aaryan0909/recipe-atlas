@@ -34,6 +34,9 @@ const TRAVELER = {
   nutmeg: { emoji: '🌰', line: 'I cost a treaty article. Now I am in your eggnog. Inflation works both ways.' },
   cloves: { emoji: '🌸', line: 'I paid for the first trip around the world. These days I mostly go up in smoke.' },
   cardamom: { emoji: '🌿', line: 'Kerala pod, Arab coffee, Swedish bun. I get around.' },
+  saffron: { emoji: '🧵', line: "Three threads per flower, picked by hand. I coloured a goddess's temple before I ever coloured a rice pot." },
+  olive: { emoji: '🫒', line: 'I lit palaces, fed athletes, and washed Romans. One tree, four careers.' },
+  grape: { emoji: '🍇', line: 'I became wine before writing existed. Then a bug nearly killed me and a graft saved me.' },
 }
 const FALLBACK_TRAVELER = { emoji: '✦', line: 'I have traveled a long way to get to your kitchen.' }
 
@@ -104,6 +107,13 @@ export default function App() {
   // on their own (slider, era tick, stop tap, carrier chip).
   const [explored, setExplored] = useState(false)
   const timerRef = useRef(null)
+  // Backlog (2026-10-24): gate autoplay on the stage entering the viewport.
+  // On phones the stage sits below masthead/tabs/framing, so the film used
+  // to finish before the reader ever scrolled to it. Autoplay stays pending
+  // until the stage is seen once; any user control (play button, journey
+  // switch) cancels the pending autoplay.
+  const stageRef = useRef(null)
+  const autoplayPendingRef = useRef(false)
 
   useEffect(() => {
     // Phase B: the catalog is demoted out of the primary UI. Dishes live only
@@ -119,10 +129,35 @@ export default function App() {
         const defJourney = journeysDoc.journeys.find((j) => j.standard === 'new') || journeysDoc.journeys[0]
         setJourneyId(defJourney.id)
         setYear(defJourney.stops[0].year)
-        setPlaying(!prefersReducedMotion())
+        // Backlog (2026-10-24): do not autoplay yet; the stage observer below
+        // starts the film once the stage is actually in view.
+        autoplayPendingRef.current = true
+        setPlaying(false)
       })
       .catch((e) => setError(e.message))
   }, [])
+
+  // Backlog (2026-10-24): start the film only once the stage enters the
+  // viewport (once). Until then the journey sits paused at stop 1 with the
+  // prominent Play button in the timeline.
+  useEffect(() => {
+    if (!bundle || !stageRef.current || typeof IntersectionObserver === 'undefined') {
+      if (bundle && autoplayPendingRef.current) {
+        autoplayPendingRef.current = false
+        setPlaying(!prefersReducedMotion())
+      }
+      return
+    }
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting) && autoplayPendingRef.current) {
+        autoplayPendingRef.current = false
+        setPlaying(!prefersReducedMotion())
+        observer.disconnect()
+      }
+    }, { threshold: 0.2 })
+    observer.observe(stageRef.current)
+    return () => observer.disconnect()
+  }, [bundle])
 
   const journey = useMemo(() => {
     if (!bundle) return null
@@ -219,6 +254,7 @@ export default function App() {
 
   const pickJourney = (id) => {
     const j = bundle.journeys.find((x) => x.id === id)
+    autoplayPendingRef.current = false
     setJourneyId(id)
     setYear(j.stops[0].year)
     setPickedStop(null)
@@ -324,7 +360,7 @@ export default function App() {
         </div>
       )}
 
-      <section className="stage">
+      <section className="stage" ref={stageRef}>
         <div className="map-wrap">
           <svg viewBox={`0 0 ${W} ${H}`} className="map" role="img" aria-label={`World map of the ${journey.name} journey`}>
             <path d={geo.path(geoGraticule10())} className="graticule" />
@@ -366,7 +402,7 @@ export default function App() {
           </svg>
           {mapNote && <p className="map-note">{mapNote}</p>}
           <div className="timeline">
-            <button className="play" onClick={() => { if (year >= maxYear) setYear(minYear); setPickedStop(null); setPlaying((p) => !p) }} aria-label={playing ? 'Pause' : 'Play'}>
+            <button className="play" onClick={() => { autoplayPendingRef.current = false; if (year >= maxYear) setYear(minYear); setPickedStop(null); setPlaying((p) => !p) }} aria-label={playing ? 'Pause' : 'Play'}>
               {playing ? '❚❚' : '▶'}
             </button>
             <span className="year-read">{fmtYear(Math.round(year))}</span>
