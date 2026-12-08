@@ -89,7 +89,27 @@ button { font-family: inherit; cursor: pointer; }
 .stats { display: flex; gap: 18px; flex-wrap: wrap; color: var(--muted); font-size: 0.9rem; }
 .stats strong { color: var(--text); font-size: 1.15rem; margin-right: 4px; }
 
-.journey-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 14px; }
+.journey-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 14px; }
+
+/* Journey-pill filters (Dec 8 Pixel pass): search + origin region/era
+   chips above the tab row. Chips reuse the tab pill shape; the active chip
+   inverts to text-on-panel so its state is never colour-only. */
+.journey-filters { display: flex; flex-direction: column; gap: 8px; margin: 18px 0 0; }
+.filter-search {
+  width: 100%; max-width: 340px; min-height: 44px; padding: 9px 14px;
+  font-size: 0.95rem; color: var(--text); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 999px; font-family: inherit;
+}
+.filter-search::placeholder { color: var(--muted); }
+.filter-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip {
+  background: var(--panel); color: var(--muted); border: 1px solid var(--line);
+  border-radius: 999px; padding: 7px 14px; font-size: 0.9rem; min-height: 36px;
+}
+.chip:hover { color: var(--text); border-color: var(--text); }
+.chip.active { background: var(--text); color: var(--panel); border-color: var(--text); font-weight: 600; }
+.filter-count { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.filter-clear { background: none; border: none; color: var(--accent); text-decoration: underline; cursor: pointer; font-size: 0.9rem; padding: 0; }
 
 .tab {
   background: var(--panel);

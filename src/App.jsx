@@ -37,12 +37,44 @@ const TRAVELER = {
   saffron: { emoji: '🧵', line: "Three threads per flower, picked by hand. I coloured a goddess's temple before I ever coloured a rice pot." },
   olive: { emoji: '🫒', line: 'I lit palaces, fed athletes, and washed Romans. One tree, four careers.' },
   grape: { emoji: '🍇', line: 'I became wine before writing existed. Then a bug nearly killed me and a graft saved me.' },
+  lemon: { emoji: '🍋', line: 'A hybrid accident that ended up curing sailors, salting tagines, and sweetening Paris. Not bad for a garden fruit.' },
+  orange: { emoji: '🍊', line: 'Two fruits, one name, and I named a colour. Beat that.' },
+  apple: { emoji: '🍎', line: 'Grafting made me. Then I made pie, cider, and a proverb.' },
 }
 const FALLBACK_TRAVELER = { emoji: '✦', line: 'I have traveled a long way to get to your kitchen.' }
 
 // Phase C (backlog, 2026-11-17): the film autoplays on load and on every
 // journey switch, which ignores prefers-reduced-motion. With reduced motion
 // preferred, the journey loads paused at its first stop instead.
+// Dec 8 Pixel pass: with 31 journeys the tab row is a wall of pills. Region
+// and era are derived mechanically from each journey's first stop (its
+// origin country and year), never written fresh, so the filters cannot
+// introduce new claims.
+const COUNTRY_TO_REGION = {
+  Bolivia: 'Americas', Brazil: 'Americas', Ecuador: 'Americas',
+  'Ecuador / Peru': 'Americas', Mexico: 'Americas', Paraguay: 'Americas',
+  Peru: 'Americas', 'Peru / Bolivia': 'Americas',
+  Ethiopia: 'Africa',
+  China: 'Asia', Georgia: 'Asia', India: 'Asia', Indonesia: 'Asia',
+  Israel: 'Asia', Kazakhstan: 'Asia', Kyrgyzstan: 'Asia', 'Sri Lanka': 'Asia',
+  Syria: 'Asia', Turkey: 'Asia', Turkmenistan: 'Asia',
+  Greece: 'Europe',
+  'Papua New Guinea': 'Oceania',
+}
+function originRegion(journey) {
+  return COUNTRY_TO_REGION[journey.stops[0].country] || 'Other'
+}
+const ERA_BANDS = [
+  { label: 'Before 5000 BCE', test: (y) => y < -5000 },
+  { label: '5000–1000 BCE', test: (y) => y >= -5000 && y < -1000 },
+  { label: '1000 BCE–1500', test: (y) => y >= -1000 && y < 1500 },
+  { label: 'After 1500', test: (y) => y >= 1500 },
+]
+function originEra(journey) {
+  const y = journey.stops[0].year
+  return (ERA_BANDS.find((b) => b.test(y)) || { label: 'Other' }).label
+}
+
 function prefersReducedMotion() {
   return typeof window !== 'undefined'
     && window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -101,6 +133,10 @@ export default function App() {
   const [pickedStop, setPickedStop] = useState(null)
   const [mapNote, setMapNote] = useState(null)
   const [quiz, setQuiz] = useState(null)
+  // Journey-pill filters (Dec 8 Pixel pass): search + origin region + origin era.
+  const [tabQuery, setTabQuery] = useState('')
+  const [tabRegion, setTabRegion] = useState('All')
+  const [tabEra, setTabEra] = useState('All')
   // Phase C (backlog #75, progressive route reveal): the ghost route spoils
   // the journey on frame one, so it stays hidden while the film plays.
   // It appears only when the film completes or the reader starts exploring
@@ -235,6 +271,30 @@ export default function App() {
 
   const { meta } = bundle
   const totalStops = bundle.journeys.reduce((n, j) => n + j.stops.length, 0)
+  // Journey-pill filters: search matches name or tagline; region and era
+  // come from each journey's origin (first stop). The journey being read
+  // stays pinned in the row even when a filter hides it, so the reader
+  // never loses their place. Plain computation, not a hook: this section
+  // runs after the early loading/error returns, so no hook may be added here.
+  const regionOptions = ['All', 'Americas', 'Africa', 'Asia', 'Europe', 'Oceania']
+    .filter((r) => r === 'All' || bundle.journeys.some((j) => originRegion(j) === r))
+  const eraOptions = ['All', ...ERA_BANDS.map((b) => b.label)]
+    .filter((e) => e === 'All' || bundle.journeys.some((j) => originEra(j) === e))
+  const filtersActive = tabQuery.trim() !== '' || tabRegion !== 'All' || tabEra !== 'All'
+  const visibleJourneys = (() => {
+    const q = tabQuery.trim().toLowerCase()
+    const list = bundle.journeys.filter((j) => {
+      if (q && !(j.name.toLowerCase().includes(q) || (j.tagline || '').toLowerCase().includes(q))) return false
+      if (tabRegion !== 'All' && originRegion(j) !== tabRegion) return false
+      if (tabEra !== 'All' && originEra(j) !== tabEra) return false
+      return true
+    })
+    if (!list.some((j) => j.id === journeyId)) {
+      const active = bundle.journeys.find((j) => j.id === journeyId)
+      if (active) list.push(active)
+    }
+    return list
+  })()
   const stops = journey.stops
   const revealed = stops.filter((s) => s.year <= year)
   const autoStop = Math.max(0, revealed.length - 1)
@@ -324,8 +384,44 @@ export default function App() {
         </div>
       </header>
 
+      <div className="journey-filters">
+        <input
+          type="search"
+          className="filter-search"
+          placeholder="Search journeys…"
+          aria-label="Search journeys"
+          value={tabQuery}
+          onChange={(e) => setTabQuery(e.target.value)}
+        />
+        <div className="filter-chips" role="group" aria-label="Filter by origin region">
+          {regionOptions.map((r) => (
+            <button key={r} className={tabRegion === r ? 'chip active' : 'chip'} aria-pressed={tabRegion === r} onClick={() => setTabRegion(r)}>
+              {r}
+            </button>
+          ))}
+        </div>
+        <div className="filter-chips" role="group" aria-label="Filter by origin era">
+          {eraOptions.map((e) => (
+            <button key={e} className={tabEra === e ? 'chip active' : 'chip'} aria-pressed={tabEra === e} onClick={() => setTabEra(e)}>
+              {e}
+            </button>
+          ))}
+        </div>
+        <p className="filter-count">
+          Showing {visibleJourneys.length} of {bundle.journeys.length} journeys
+          {filtersActive && (
+            <>
+              {' · '}
+              <button className="filter-clear" onClick={() => { setTabQuery(''); setTabRegion('All'); setTabEra('All') }}>
+                Clear filters
+              </button>
+            </>
+          )}
+        </p>
+      </div>
+
       <nav className="journey-tabs" aria-label="Ingredient journeys">
-        {bundle.journeys.map((j) => (
+        {visibleJourneys.map((j) => (
           <button
             key={j.id}
             className={j.id === journeyId ? 'tab active' : 'tab'}
