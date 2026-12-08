@@ -284,7 +284,8 @@ export default function App() {
   const visibleJourneys = (() => {
     const q = tabQuery.trim().toLowerCase()
     const list = bundle.journeys.filter((j) => {
-      if (q && !(j.name.toLowerCase().includes(q) || (j.tagline || '').toLowerCase().includes(q))) return false
+      if (q && !(j.name.toLowerCase().includes(q) || (j.tagline || '').toLowerCase().includes(q)
+        || j.stops.some((s) => s.place.toLowerCase().includes(q) || (s.country || '').toLowerCase().includes(q)))) return false
       if (tabRegion !== 'All' && originRegion(j) !== tabRegion) return false
       if (tabEra !== 'All' && originEra(j) !== tabEra) return false
       return true
